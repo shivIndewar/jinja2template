@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SNBP - International public school</title>
+</head>
+<body>
+    <H1> Results</H1>
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Marks</th>
+        </tr>
+        {% for student in marks %}
+        <tr>
+            <td>{{ student.name }}</td>
+            <td>{{ student.marks }}</td>
+        </tr>
+        {% endfor %}
+    </table>    
+</body>
+</html>
